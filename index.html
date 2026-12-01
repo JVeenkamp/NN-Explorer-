@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NN Explorer — Interactive Neural Network Architectures</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="brand">
+    <span class="logo">NN</span>
+    <div>
+      <h1>NN Explorer</h1>
+      <p class="tagline">Explore how neural network architectures differ — visually.</p>
+    </div>
+  </div>
+  <nav id="arch-tabs" aria-label="Architecture"></nav>
+  <div class="stats">
+    <div class="stat"><span id="stat-layers">0</span><label>layers</label></div>
+    <div class="stat"><span id="stat-params">0</span><label>parameters</label></div>
+  </div>
+</header>
+
+<div id="workspace">
+  <aside id="controls">
+    <h2>Parameters</h2>
+    <div id="control-list"></div>
+    <div class="hint">
+      <strong>Controls:</strong> drag to pan, scroll to zoom,
+      double-click to zoom in, click any layer to inspect it.
+    </div>
+  </aside>
+
+  <main id="canvas-wrap">
+    <svg id="canvas" xmlns="http://www.w3.org/2000/svg" tabindex="0">
+      <g id="viewport"></g>
+    </svg>
+    <div id="zoom-controls">
+      <button id="zoom-in" title="Zoom in">+</button>
+      <button id="zoom-out" title="Zoom out">&minus;</button>
+      <button id="zoom-fit" title="Fit to screen">Fit</button>
+    </div>
+  </main>
+
+  <aside id="inspector">
+    <h2 id="inspector-title">Overview</h2>
+    <div id="inspector-body"></div>
+  </aside>
+</div>
+
+<script src="js/model.js" defer></script>
+<script src="js/render.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
